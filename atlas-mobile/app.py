@@ -149,6 +149,7 @@ def home():
       <meta charset="UTF-8">
       <meta name="viewport" content="width=device-width, initial-scale=1.0">
       <title>Atlas Mobile</title>
+      <link rel="icon" href="data:,">
       <style>
         * { box-sizing: border-box; }
 
@@ -235,19 +236,14 @@ def home():
           <label>Fichier texte</label>
           <input type="file" name="file" accept=".txt" />
 
-          <button type="submit">Générer la vidéo</button>
           <label>Mode vidéo</label>
-<select name="mode">
-  <option value="auto">Automatique</option>
-  <option value="tiktok">TikTok (30-60s)</option>
-  <option value="doc">Documentaire (5 min)</option>
-</select>
-<label>Mode vidéo</label>
-<select name="mode">
-  <option value="auto">Automatique</option>
-  <option value="tiktok">TikTok (30-60s)</option>
-  <option value="doc">Documentaire (5 min)</option>
-</select>
+          <select name="mode" style="width:100%;padding:14px;border-radius:14px;border:1px solid #334155;background:#0f172a;color:white;font-size:16px;">
+            <option value="auto">Automatique</option>
+            <option value="tiktok">TikTok (30-60s)</option>
+            <option value="doc">Documentaire (5 min)</option>
+          </select>
+
+          <button type="submit">Générer la vidéo</button>
         </form>
       </div>
     </body>
